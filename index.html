@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Folio · Anime & manga tracker</title>
+<link rel="stylesheet" href="styles/base.css">
+<link rel="stylesheet" href="styles/style.css">
+<link rel="stylesheet" href="styles/posters.css">
+</head>
+<body>
+<header>
+ <div class="brand"><svg aria-hidden="true" width="36" height="36" viewBox="0 0 40 40"><path fill="#ff4052" d="M2 7 18 13V36L2 29ZM22 13 38 7 38 29 22 36Z"/><path d="M7 2 20 7 33 2v4L20 11 7 6Z" fill="#ff8b83"/></svg>Folio</div>
+ <nav><button id="home" class="active" data-icon="grid">Library</button><button id="other" data-icon="stats">Stats</button></nav>
+ <div class="search push" data-icon="search"><input type="search" id="query" aria-label="Search" placeholder="Search titles…"></div>
+ <button class="icon" id="data" data-icon="data" title="Your data and backups" aria-label="Your data and backups"></button>
+ <button id="new" class="primary" data-icon="add">Add title</button>
+</header>
+<main id="main"></main>
+<dialog id="modal" aria-labelledby="dialogTitle"></dialog>
+<div role="status" id="toast" hidden></div>
+<script src="scripts/base.js"></script>
+<script src="scripts/app.js"></script>
+</body>
+</html>
