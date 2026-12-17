@@ -2,7 +2,9 @@
 
 An anime and manga tracker for remembering the last episode you watched or chapter you read. The six fictional series let you explore the library before adding your own.
 
-![Folio with a featured series, progress controls and five typographic cover designs](assets/preview.jpg)
+**[Live Demo](https://imkelle.github.io/folio/)** · No sign-in required. Changes stay in your browser. Use sample data for the demo.
+
+[![Folio with a featured series, progress controls and five typographic cover designs](assets/preview.jpg)](https://imkelle.github.io/folio/)
 
 ## Track a series
 
